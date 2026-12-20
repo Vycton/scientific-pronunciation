@@ -2,18 +2,21 @@
 
 Spoken scientific names for the species list of
 [Anki Naturalist](https://github.com/Vycton/anki-naturalist): every word of its
-names (53,887 genera, higher taxa and species epithets), in two pronunciations.
-A species is its genus and its epithet played one after the other.
+names (53,887 genera, higher taxa and species epithets), and every species
+name said whole (61,743, without a pause between genus and epithet), in two
+pronunciations.
 
 | Folder | Pronunciation | Voice |
 | --- | --- | --- |
 | `audio/nl-NL-Colette/` | Dutch school: Latin read with Dutch sounds | Colette (nl-NL) |
 | `audio/en-GB-Sonia/` | English school: Latin read with English sounds | Sonia (en-GB) |
 
-- `index-<voice>.json`: `{word: {"ipa", "file"}}` (the word in lower case).
+- `index-<voice>.json`: `{word: {"ipa", "file"}}` (the word in lower case),
+  and `{"genus epithet": {"ipa", "file"}}` for the species names said whole.
 - Files: mp3, 32 kbps mono, `naturalist-say-<word>-<hash>.mp3` (the hash is of
   the voice and the IPA, so a better pronunciation gets a new file).
-- `lexicons/`: the IPA as PLS lexicons, which Azure read while saying them.
+- `lexicons/`: the IPA as PLS lexicons, which Azure read while saying them
+  (`binomials-<voice>/` for the whole species names).
 
 Made by `build_pronounce_audio.py` in Anki Naturalist from its pronunciation
 rules (`knowledge/pronounce.py`): the Latin stress (from Wiktionary and Lewis &
