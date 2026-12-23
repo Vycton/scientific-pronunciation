@@ -2,7 +2,8 @@
 
 Spoken scientific names for the species list of
 [Anki Naturalist](https://github.com/Vycton/anki-naturalist): every word of its
-names (53,887 genera, higher taxa and species epithets), and every species
+names (53,887 genera, higher taxa and species epithets), 7,020 more names of the
+ranks in between (subfamilies, tribes, infraorders, subgenera ...), and every species
 name said whole (61,743, without a pause between genus and epithet), in two
 pronunciations.
 
@@ -16,7 +17,8 @@ pronunciations.
 - Files: mp3, 32 kbps mono, `naturalist-say-<word>-<hash>.mp3` (the hash is of
   the voice and the IPA, so a better pronunciation gets a new file).
 - `lexicons/`: the IPA as PLS lexicons, which Azure read while saying them
-  (`binomials-<voice>/` for the whole species names).
+  (`binomials-<voice>/` for the whole species names, `between-<voice>/` for the
+  ranks in between).
 
 Made by `build_pronounce_audio.py` in Anki Naturalist from its pronunciation
 rules (`knowledge/pronounce.py`): the Latin stress (from Wiktionary and Lewis &
