@@ -27,3 +27,9 @@ quarter of the words have a guessed stress.
 
 Synthetic voices: Microsoft Azure AI Speech (Colette, Sonia), made on the paid
 tier, December 2026.
+
+## Made with AI
+
+The voices are synthetic (see above). The pronunciation rules, the software and this
+text were written with Claude (Anthropic). The rules are ordinary code, not a language
+model. No expert in Latin has checked the pronunciations.
